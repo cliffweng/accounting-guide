@@ -35,7 +35,6 @@ Every topic page carries a badge (🎯 Interview frequent / Interview occasional
 
 - **The accounting equation** — the identity the whole field hangs from, and the fastest way to check whether a set of statements is internally consistent.
 - **Accrual vs. cash** — the single most-missed concept. Expect "net income was up, why is cash down?" and "is this company actually profitable?" with zero setup.
-- **Journal entries, lite** — just enough concept to see *why* depreciation is a non-cash expense and why receivables can be good news. Not a drill.
 - **Income statement** — structure, the recurring vs. non-recurring distinction, and reading growth *quality* rather than growth rate.
 - **Balance sheet** — assets = liabilities + equity, what a deficit actually means, and reading operating leverage off a fixed-cost base.
 - **Cash flow statement** — CFO vs. CFI vs. CFF, why CFO should roughly track net income over a cycle, and capex.
@@ -44,7 +43,7 @@ Every topic page carries a badge (🎯 Interview frequent / Interview occasional
 - **Ratios** — DuPont, ROIC vs. ROE, and what leverage does to reported returns.
 - **Interview hotspots** — how to actually deliver "walk me through the three statements" out loud in 8–12 minutes, including the traps.
 
-**Occasional/Background**: journal-entry mechanics, revenue recognition edge cases, expense-matching detail, D&A schedules, and inventory/COGS accounting mechanics. These matter but rarely anchor a loop on their own.
+**Occasional/Background**: journal entries, lite (just enough concept to see *why* depreciation is a non-cash expense and why receivables can be good news — not a drill), revenue recognition edge cases, expense-matching detail, D&A schedules, and inventory/COGS accounting mechanics. These matter but rarely anchor a loop on their own.
 
 This split is a judgment call based on what shows up in banking and markets interviews, not a guarantee for any specific process — adjust your prep if a role is unusually FP&A-, audit-, or quant-research-flavored.
 
@@ -83,7 +82,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open `http://localhost:4000`.
+Then open `http://localhost:4000/accounting-guide/`.
 
 ## License
 

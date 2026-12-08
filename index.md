@@ -13,27 +13,27 @@ A practical, no-fluff guide to reading the three financial statements — built 
 - Each topic in the left nav is a **standalone page you can read in ~10 minutes**.
 - Every page follows the same shape: **why it matters**, **core concepts**, a **mental model**, **interview questions** with brief answer keys, and a short **watch list** of verified YouTube videos.
 - Topics run foundational → applied. Read them in order the first time, or jump straight to the topic you need.
-- Interview badges tell you where to spend prep time: **🎯 Frequent**, **Occasional**, or **Background**.
+- Interview badges tell you where to spend prep time: **🎯 Interview frequent**, **Interview occasional**, or **Background**.
 - Nothing here requires a backend, a data feed, an API key, or a login — it's just reading.
 
 ## Roadmap
 
 | # | Topic | Interview |
 |---|---|---|
-| 01 | [The accounting equation](topics/01-accounting-equation/) | 🎯 Frequent |
-| 02 | [Accrual vs. cash](topics/02-accrual-vs-cash/) | 🎯 Frequent |
-| 03 | [Journal entries, lite](topics/03-journal-entries-lite/) | Occasional |
-| 04 | [Income statement](topics/04-income-statement/) | 🎯 Frequent |
-| 05 | [Balance sheet](topics/05-balance-sheet/) | 🎯 Frequent |
-| 06 | [Cash flow statement](topics/06-cash-flow-statement/) | 🎯 Frequent |
-| 07 | [Linking the three statements](topics/07-linking-three-statements/) | 🎯 Frequent |
-| 08 | [Revenue recognition basics](topics/08-revenue-recognition/) | Occasional |
-| 09 | [Expenses & matching](topics/09-expenses-matching/) | Occasional |
-| 10 | [Working capital](topics/10-working-capital/) | 🎯 Frequent |
-| 11 | [Ratios (liquidity, profitability, leverage)](topics/11-ratios/) | 🎯 Frequent |
+| 01 | [The accounting equation](topics/01-accounting-equation/) | 🎯 Interview frequent |
+| 02 | [Accrual vs. cash](topics/02-accrual-vs-cash/) | 🎯 Interview frequent |
+| 03 | [Journal entries, lite](topics/03-journal-entries-lite/) | Interview occasional |
+| 04 | [Income statement](topics/04-income-statement/) | 🎯 Interview frequent |
+| 05 | [Balance sheet](topics/05-balance-sheet/) | 🎯 Interview frequent |
+| 06 | [Cash flow statement](topics/06-cash-flow-statement/) | 🎯 Interview frequent |
+| 07 | [Linking the three statements](topics/07-linking-three-statements/) | 🎯 Interview frequent |
+| 08 | [Revenue recognition basics](topics/08-revenue-recognition/) | Interview occasional |
+| 09 | [Expenses & matching](topics/09-expenses-matching/) | Interview occasional |
+| 10 | [Working capital](topics/10-working-capital/) | 🎯 Interview frequent |
+| 11 | [Ratios (liquidity, profitability, leverage)](topics/11-ratios/) | 🎯 Interview frequent |
 | 12 | [Depreciation & amortization](topics/12-depreciation-amortization/) | Background |
 | 13 | [Inventory & COGS](topics/13-inventory-cogs/) | Background |
-| 14 | [Interview hotspots](topics/14-interview-hotspots/) | 🎯 Frequent |
+| 14 | [Interview hotspots](topics/14-interview-hotspots/) | 🎯 Interview frequent |
 
 ## Suggested path for a banking screen
 
