@@ -84,7 +84,7 @@ This is the single most important page in the guide. If you can explain how the 
 
 ## Watch
 
-- [Connecting the Income Statement, Balance Sheet, and Cash Flow Statement](https://www.youtube.com/watch?v=f3T0tCjw1k8) — Brian Feroldi. A worked tutorial example where one business's transactions flow through all three statements, which is exactly the mental model above.
+- [How the 3 Financial Statements Connect Together](https://www.youtube.com/watch?v=f3T0tCjw1k8) — Josh Aharonoff (Your CFO Guy). A worked tutorial example where one business's transactions flow through all three statements, which is exactly the mental model above.
 - [The Ultimate Guide to Financial Statements](https://www.youtube.com/watch?v=eorpdJUWfTA) — Accounting Stuff. A single deep dive covering all three in order; good consolidation read.
 - [How to Read Financial Statements w/ Brian Feroldi (TIP752)](https://www.youtube.com/watch?v=vIameomgKMQ) — The Investor's Podcast. Longer, but excellent on *how to think* when reading statements rather than just where the lines are.
 

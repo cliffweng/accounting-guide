@@ -120,7 +120,7 @@ You now have the content. This page is about *delivery* — how to say it out lo
 
 ## Watch
 
-- [Connecting the Income Statement, Balance Sheet, and Cash Flow Statement](https://www.youtube.com/watch?v=f3T0tCjw1k8) — Brian Feroldi. The closest thing to a rehearsed version of the full walkthrough, with a worked example whose structure you can imitate.
+- [How the 3 Financial Statements Connect Together](https://www.youtube.com/watch?v=f3T0tCjw1k8) — Josh Aharonoff (Your CFO Guy). The closest thing to a rehearsed version of the full walkthrough, with a worked example whose structure you can imitate.
 - [How to Read Financial Statements w/ Brian Feroldi (TIP752)](https://www.youtube.com/watch?v=vIameomgKMQ) — The Investor's Podcast. Longer, and worth it: it's about *how to think* while reading statements, and it closes with a red-flag checklist covering all three.
 - [Basic cash flow statement](https://www.youtube.com/watch?v=Mioqyv_IW3E) and [Accrual basis of accounting](https://www.youtube.com/watch?v=NNhyZFHAzaA) — Khan Academy. Re-watch these two the night before; they are the foundation of the two most common follow-up questions.
 
